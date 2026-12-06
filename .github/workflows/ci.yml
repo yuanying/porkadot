@@ -43,7 +43,7 @@ jobs:
           # renovate: datasource=go depName=github.com/getsops/sops/v3
           SOPS_VERSION: v3.13.3
           # renovate: datasource=go depName=filippo.io/age
-          AGE_VERSION: v1.3.2
+          AGE_VERSION: v1.4.0
         run: |
           go install "github.com/getsops/sops/v3/cmd/sops@${SOPS_VERSION}"
           go install "filippo.io/age/cmd/age-keygen@${AGE_VERSION}"
