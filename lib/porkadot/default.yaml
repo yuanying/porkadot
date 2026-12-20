@@ -26,7 +26,7 @@ addons:
     plugin_image_tag: v1.10.0-flannel1
     daemon_image_repository: flannel/flannel
     # renovate: datasource=docker depName=flannel/flannel
-    daemon_image_tag: v0.28.11
+    daemon_image_tag: v0.29.0
     resources:
       requests:
         cpu: "100m"
