@@ -1,0 +1,8 @@
+{
+  "include": ["skills/porkadot/SKILL.md", "skills/porkadot/references/*.md"],
+  "limits": {
+    "skills/porkadot/SKILL.md": 714,
+    "skills/porkadot/references/operations.md": 11947,
+    "skills/porkadot/references/troubleshooting.md": 10024
+  }
+}

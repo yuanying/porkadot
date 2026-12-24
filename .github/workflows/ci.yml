@@ -28,6 +28,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - uses: yuanying/penelope/.github/actions/resident-docs@06fec1749470198925589b6055fccd983e7db6a3
       # The Ruby is read from .ruby-version. Gemfile.lock is not committed, so
       # setup-ruby resolves the gems from the gemspec on each run and caches
       # them under the lockfile it generated.
