@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Follow the [resident document guidelines](https://github.com/yuanying/penelope/blob/main/docs/resident-docs.md) when editing skills.
+
 ## Commands
 
 - **Run tests**: `bundle exec rake test`

@@ -48,4 +48,6 @@ To install this gem onto your local machine, run `bundle exec rake install`. To 
 
 ## Contributing
 
+For skill changes, follow the [resident document guidelines](https://github.com/yuanying/penelope/blob/main/docs/resident-docs.md).
+
 Bug reports and pull requests are welcome on GitHub at https://github.com/yuanying/porkadot.
